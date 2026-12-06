@@ -1,0 +1,216 @@
+title: Safe Aisle · Recall warnings while you shop, free and open source
+description: Safe Aisle is a free, open source browser extension for Chrome and Firefox. It warns you when a product you're viewing is on an official CPSC recall, and it never sends your browsing anywhere.
+path:
+nav: home
+---
+<section class="hero" aria-labelledby="hero-title">
+  <div class="bg-dots" aria-hidden="true"></div>
+  <svg class="bg-rings" aria-hidden="true" viewBox="0 0 800 800" style="right:-220px;top:40px;width:820px;height:820px"><g fill="none" stroke="currentColor"><circle cx="400" cy="400" r="398"/><circle cx="400" cy="400" r="300"/><circle cx="400" cy="400" r="202"/><circle cx="400" cy="400" r="104"/></g></svg>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="status-pill caption-5"><b>Free and open source</b> For Chrome and Firefox</p>
+      <h1 id="hero-title" class="heading-1 grad">The recall warning the store won't show you</h1>
+      <p class="lede">See a warning when the product you're viewing has been recalled. Checked on your computer, never sent anywhere.</p>
+      <div class="cta-block" id="install">
+        <div class="hero-cta">
+          <a class="btn btn-pri btn-lg" href="https://github.com/safeaisle-app/safeaisle-extension" data-install>{{icon:download-simple}}<span class="lbl">Add to Chrome, it's free</span></a>
+          <a class="btn btn-sec btn-lg" href="https://github.com/safeaisle-app/safeaisle-extension" rel="noopener">{{icon:github-logo}}View the code</a>
+        </div>
+        <p class="install-note body-6"></p>
+      </div>
+      <ul class="proof body-6">
+        <li>{{icon:check:icon-sm}}No account or sign up</li>
+        <li>{{icon:check:icon-sm}}No tracking or analytics</li>
+        <li>{{icon:check:icon-sm}}Apache 2.0 licensed</li>
+      </ul>
+    </div>
+
+    <figure class="store-fig" style="margin:0">
+      <div class="store" aria-label="Example store page with a Safe Aisle warning">
+        <div class="island-wrap">
+          <div class="island" data-island role="status" aria-live="polite">
+            <div class="island-eye"><span class="island-blip"></span></div>
+            <div class="island-copy">
+              <div class="island-title">Checking this product</div>
+              <div class="island-detail"><div>
+                <div class="island-actions"><span>CPSC notice</span><span>Wrong match?</span></div>
+              </div></div>
+            </div>
+          </div>
+        </div>
+        <div class="store-chrome caption-5" aria-hidden="true"><i></i><i></i><i></i><span>shop.example/rocking-sleeper</span></div>
+        <div class="store-bar caption-5">{{icon:magnifying-glass:icon-sm}}infant sleeper</div>
+        <div class="store-body">
+          <div class="store-img" aria-hidden="true">
+            <svg viewBox="0 0 200 140" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M30 60 Q100 120 170 60"/><path d="M40 66 L40 100 M160 66 L160 100"/><path d="M20 108 Q100 136 180 108"/><path d="M60 44 Q100 28 140 44"/><path d="M60 44 L52 70 M140 44 L148 70"/></svg>
+          </div>
+          <div class="store-info">
+            <span class="title-4">Rocking infant sleeper, model RS 210</span>
+            <span class="stars caption-5" aria-label="4.6 out of 5 stars">★★★★★ <span class="muted">2,318</span></span>
+            <span class="store-price">$64.99</span>
+            <div class="store-lines" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="store-buy" aria-hidden="true">Add to cart</div>
+          </div>
+        </div>
+      </div>
+      <figcaption class="mock-label caption-5">Example store page and product, made up for this demo. <button class="btn-link" type="button" data-replay-global>Replay</button></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section aria-labelledby="problem-title">
+  <div class="wrap">
+    <div class="section-head rise">
+      <p class="eyebrow caption-3">The problem</p>
+      <h2 id="problem-title" class="heading-2">Recalls happen. Almost nobody hears about them.</h2>
+      <p class="lede">A recall is announced in a press release and a government database. Meanwhile the same product keeps selling on big marketplaces, often from third party sellers, with no warning on the page.</p>
+    </div>
+    <div class="stats">
+      <article class="stat rise">
+        <div class="num">6%</div>
+        <p>of consumers act on a recall when it's announced only by press release.</p>
+        <cite class="caption-5">CPSC data, fiscal years 2013 to 2016, Recall Effectiveness Workshop</cite>
+      </article>
+      <article class="stat rise">
+        <div class="num">10%</div>
+        <p>of recalled children's products are ever fixed or destroyed.</p>
+        <cite class="caption-5">Kids In Danger, 2012 finding</cite>
+      </article>
+      <article class="stat rise">
+        <div class="num">400k+</div>
+        <p>third party products Amazon was ordered to recall after the CPSC ruled it a distributor in 2024.</p>
+        <cite class="caption-5">CPSC decision, July 2024</cite>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how" aria-labelledby="how-title">
+  <svg class="bg-rings" aria-hidden="true" viewBox="0 0 800 800" style="right:-260px;top:-120px;width:720px;height:720px"><g fill="none" stroke="currentColor"><circle cx="400" cy="400" r="398"/><circle cx="400" cy="400" r="280"/><circle cx="400" cy="400" r="162"/></g></svg>
+  <div class="wrap">
+    <div class="section-head rise">
+      <p class="eyebrow caption-3">How it works</p>
+      <h2 id="how-title" class="heading-2">Shop like normal. It watches the aisle.</h2>
+      <p class="lede">Three things happen, and none of them send your browsing anywhere.</p>
+    </div>
+    <ol class="steps">
+      <li class="step rise">
+        <span class="step-n caption-3">01</span>
+        <div class="step-ico">{{icon:download-simple}}</div>
+        <h3 class="heading-6">A fresh recall list, once a day</h3>
+        <p class="body-3">The extension downloads one public file of CPSC recalls each day. Everyone gets the same file, so it says nothing about you.</p>
+      </li>
+      <li class="step rise">
+        <span class="step-n caption-3">02</span>
+        <div class="step-ico">{{icon:cpu}}</div>
+        <h3 class="heading-6">Matched on your computer</h3>
+        <p class="body-3">On a supported product page, Safe Aisle reads the brand, model number and barcode and compares them with the list. Right there, in your browser.</p>
+      </li>
+      <li class="step rise">
+        <span class="step-n caption-3">03</span>
+        <div class="step-ico">{{icon:warning}}</div>
+        <h3 class="heading-6">A warning only when it matters</h3>
+        <p class="body-3">If the model or barcode matches, you see the hazard, what to do, and a link to the official notice. A close but unconfirmed match says "possible" and tells you what to check.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="reveal-tag" aria-label="Our promise">
+  <p data-red="recalls">We watch the aisle for recalls. Nobody watches you.</p>
+</section>
+
+<section id="why" aria-labelledby="why-title">
+  <div class="wrap">
+    <div class="section-head rise">
+      <p class="eyebrow caption-3">Why Safe Aisle</p>
+      <h2 id="why-title" class="heading-2">Other tools help after you buy. This one helps before.</h2>
+      <p class="lede">Recall information already exists. The gap is getting it in front of you at the moment you're about to buy, without asking you to search or hand over your data.</p>
+    </div>
+    <div class="compare rise">
+      <table>
+        <thead>
+          <tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col" class="us">Safe Aisle</th><th scope="col">Government recall sites</th><th scope="col">Recall alert apps and emails</th><th scope="col">The store itself</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Warns you while you shop, before you buy</th><td class="us"><span class="yes">{{icon:check:icon-sm}}Yes, on the product page</span></td><td><span class="no">{{icon:x:icon-sm}}You have to search</span></td><td><span class="no">{{icon:x:icon-sm}}Usually after you register a purchase</span></td><td><span class="no">{{icon:x:icon-sm}}Only if the store acts on it</span></td></tr>
+          <tr><th scope="row">No searching or product registration</th><td class="us"><span class="yes">{{icon:check:icon-sm}}Automatic</span></td><td><span class="no">{{icon:x:icon-sm}}Manual lookups</span></td><td><span class="no">{{icon:x:icon-sm}}You add products</span></td><td><span class="yes">{{icon:check:icon-sm}}Yes</span></td></tr>
+          <tr><th scope="row">Works across several stores</th><td class="us"><span class="yes">{{icon:check:icon-sm}}Amazon, Walmart, Target, eBay</span></td><td><span class="yes">{{icon:check:icon-sm}}Covers all products</span></td><td><span class="no">{{icon:x:icon-sm}}Varies</span></td><td><span class="no">{{icon:x:icon-sm}}One store</span></td></tr>
+          <tr><th scope="row">Your browsing stays on your device</th><td class="us"><span class="yes">{{icon:check:icon-sm}}Matching runs locally</span></td><td><span class="no">{{icon:x:icon-sm}}Not applicable</span></td><td><span class="no">{{icon:x:icon-sm}}Varies, often needs an account</span></td><td><span class="no">{{icon:x:icon-sm}}The store sees everything</span></td></tr>
+          <tr><th scope="row">Free and open source</th><td class="us"><span class="yes">{{icon:check:icon-sm}}Apache 2.0, read every line</span></td><td><span class="yes">{{icon:check:icon-sm}}Free, public data</span></td><td><span class="no">{{icon:x:icon-sm}}Usually closed source</span></td><td><span class="no">{{icon:x:icon-sm}}Closed</span></td></tr>
+          <tr><th scope="row">Links to the official source</th><td class="us"><span class="yes">{{icon:check:icon-sm}}Every warning links to CPSC</span></td><td><span class="yes">{{icon:check:icon-sm}}It is the source</span></td><td><span class="no">{{icon:x:icon-sm}}Varies</span></td><td><span class="no">{{icon:x:icon-sm}}Varies</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="compare-note body-6">These are general kinds of tools, not specific products. Government recall sites are the official source, and Safe Aisle relies on them. We just bring their information to the page you're already on.</p>
+  </div>
+</section>
+
+<section id="open-source" class="night-band" data-band="night" aria-labelledby="oss-title">
+  <div class="bg-dots" aria-hidden="true"></div>
+  <svg class="bg-rings" aria-hidden="true" viewBox="0 0 800 800" style="left:-300px;bottom:-300px;width:760px;height:760px"><g fill="none" stroke="currentColor"><circle cx="400" cy="400" r="398"/><circle cx="400" cy="400" r="280"/><circle cx="400" cy="400" r="162"/></g></svg>
+  <div class="wrap night-grid">
+    <div class="rise">
+      <div class="owl-eyes" aria-hidden="true"><div class="owl-eye"><i></i></div><div class="owl-eye"><i></i></div></div>
+      <p class="eyebrow caption-3">What we stand for</p>
+      <h2 id="oss-title" class="heading-2">Free, open source, and private by design</h2>
+      <p class="lede" style="margin-top:16px">Two eyes on every product page, none on you. A tool that reads the pages you shop on should be one you can inspect, so all of Safe Aisle is public.</p>
+      <ul class="oss-list">
+        <li>{{icon:code}}<div><b>Every line is public</b><span class="body-6">The extension and the recall list builder live on GitHub under the Apache 2.0 license. Read it, fork it, audit it.</span></div></li>
+        <li>{{icon:git-branch}}<div><b>Builds you can check</b><span class="body-6">We're setting up reproducible builds so anyone can confirm the store version matches the public code.</span></div></li>
+        <li>{{icon:shield-check}}<div><b>Accuracy over alarm</b><span class="body-6">"Recalled" only appears when the model number or barcode matches an official recall. Everything else is labeled "possible".</span></div></li>
+        <li>{{icon:eye}}<div><b>Free for shoppers, for good</b><span class="body-6">No ads, no data deals, no premium tier for the warning itself.</span></div></li>
+      </ul>
+      <div class="oss-cta">
+        <a class="btn btn-pri" href="https://github.com/safeaisle-app/safeaisle-extension" rel="noopener">{{icon:github-logo}}Read the code on GitHub</a>
+        <a class="btn btn-sec" href="privacy.html">Read the privacy policy</a>
+      </div>
+    </div>
+
+    <div class="ledger rise" aria-labelledby="ledger-title">
+      <div class="ledger-head"><span id="ledger-title" class="title-4" style="color:var(--text)">What Safe Aisle keeps and sends</span><span class="caption-5">From the code</span></div>
+      <dl>
+        <div class="ledger-row"><dt>Pages and products you view</dt><dd>Read and matched inside your browser.</dd><span class="val none">Never sent</span></div>
+        <div class="ledger-row"><dt>Your settings</dt><dd>Whether Safe Aisle is on, saved in your browser's own extension storage.</dd><span class="val">On your device</span></div>
+        <div class="ledger-row"><dt>The recall list</dt><dd>One public file downloaded each day. The same file for everyone.</dd><span class="val">Download only</span></div>
+        <div class="ledger-row"><dt>Account, name, email</dt><dd>There are no accounts.</dd><span class="val none">None</span></div>
+        <div class="ledger-row"><dt>Analytics, ads, cookies</dt><dd>None in the extension, none on this website.</dd><span class="val none">None</span></div>
+        <div class="ledger-row"><dt>"Wrong match" reports</dt><dd>Opens a public GitHub issue you can read and edit first. Nothing is sent unless you send it.</dd><span class="val">Only if you send</span></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="narrow">
+    <div class="section-head rise">
+      <p class="eyebrow caption-3">Questions</p>
+      <h2 id="faq-title" class="heading-2">Good questions to ask a browser extension</h2>
+    </div>
+    <div class="faq rise">
+      <details><summary>Is it really free? What's the catch?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>It's free and open source, with no ads and nothing to sell about you. If Safe Aisle grows, we may offer paid recall monitoring to businesses such as marketplaces. The shopper extension stays free and open source.</p></div></details>
+      <details><summary>What data do you collect?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>None. The pages you view are checked inside your browser and never sent to us. The extension keeps one setting (on or off) in your browser and downloads a public recall list once a day. The <a href="privacy.html">privacy policy</a> lists every detail.</p></div></details>
+      <details><summary>Which stores does it work on?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Amazon.com, Walmart.com, Target.com and eBay.com at launch. The extension only asks for access to those sites, nothing else. More stores will follow.</p></div></details>
+      <details><summary>Where does the recall information come from?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>From the U.S. Consumer Product Safety Commission's public recall database. Every warning links to the official CPSC notice. Safe Aisle isn't affiliated with the CPSC or any store.</p></div></details>
+      <details><summary>What if it flags the wrong product?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>"Recalled" only appears when the model number or barcode matches an official recall. Weaker matches say "possible" and tell you which number to check. Every warning has a "Wrong match?" button so we can fix it in the open.</p></div></details>
+      <details><summary>Does it work in Safari, Edge or on my phone?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>It's built for desktop Chrome and Firefox. Edge and Brave can install Chrome extensions too. Safari and mobile aren't supported yet.</p></div></details>
+      <details><summary>Does it cover recalls outside the U.S.?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Not yet. The first version uses U.S. CPSC recalls only.</p></div></details>
+      <details><summary>Can I trust what's in the store version?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>You can read the code on GitHub, and we're setting up reproducible builds so anyone can check that the published extension matches it.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="final-title">
+  <svg class="bg-rings" aria-hidden="true" viewBox="0 0 800 800" style="left:50%;top:50%;width:900px;height:900px;transform:translate(-50%,-50%)"><g fill="none" stroke="currentColor"><circle cx="400" cy="400" r="398"/><circle cx="400" cy="400" r="290"/><circle cx="400" cy="400" r="182"/></g></svg>
+  <div class="wrap rise" style="position:relative">
+    <h2 id="final-title" class="heading-2 grad">Know before it's in your cart</h2>
+    <p class="lede">Free, open source, and it never sends your browsing anywhere.</p>
+    <div class="cta-block">
+      <div class="hero-cta">
+        <a class="btn btn-pri btn-lg" href="https://github.com/safeaisle-app/safeaisle-extension" data-install>{{icon:download-simple}}<span class="lbl">Add to Chrome, it's free</span></a>
+        <a class="btn btn-sec btn-lg" href="https://github.com/safeaisle-app/safeaisle-extension" rel="noopener">{{icon:github-logo}}View the code</a>
+      </div>
+      <p class="install-note body-6"></p>
+    </div>
+  </div>
+</section>

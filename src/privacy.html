@@ -1,0 +1,109 @@
+title: Privacy policy · Safe Aisle
+description: Safe Aisle doesn't collect, store or sell your data. This policy explains exactly what the extension and website do, based on the public code.
+path: privacy.html
+nav: privacy
+---
+<article class="legal">
+  <div class="narrow">
+    <header class="legal-head">
+      <p class="eyebrow caption-3">Privacy policy</p>
+      <h1 class="heading-2">We don't collect your data. Here's exactly what happens instead.</h1>
+      <p class="lede">This policy covers the Safe Aisle browser extension and the safeaisle.app website. It's written from what the code actually does, and the code is public so you can check.</p>
+      <div class="legal-meta caption-5"><span class="chip">Effective 6 December 2026</span><span class="chip">Version 1.0</span><a class="chip" href="https://github.com/safeaisle-app/safeaisle-extension" rel="noopener">{{icon:github-logo:icon-sm}}Check the code</a></div>
+    </header>
+
+    <div class="summary-card">
+      <h2 class="heading-6">The short version</h2>
+      <ul class="body-3">
+        <li>{{icon:check}}<span>The pages and products you view are checked inside your browser. They are never sent to us or anyone else.</span></li>
+        <li>{{icon:check}}<span>There are no accounts, so we never have your name, email or password.</span></li>
+        <li>{{icon:check}}<span>No analytics, ads, trackers or cookies, in the extension or on this website.</span></li>
+        <li>{{icon:check}}<span>The extension downloads one public recall file a day. The same file goes to everyone.</span></li>
+        <li>{{icon:check}}<span>We don't sell, rent or share data, because we don't have any to share.</span></li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-label="On this page">
+      <span class="title-4">On this page</span>
+      <ol class="body-6">
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#extension">What the extension does</a></li>
+        <li><a href="#stored">What's stored on your device</a></li>
+        <li><a href="#network">Network requests</a></li>
+        <li><a href="#permissions">Browser permissions</a></li>
+        <li><a href="#reports">Wrong match reports</a></li>
+        <li><a href="#ai">Optional AI check</a></li>
+        <li><a href="#website">This website</a></li>
+        <li><a href="#rights">Your rights</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#changes">Changes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <div class="prose">
+      <h2 id="who">1. Who we are</h2>
+      <p>Safe Aisle is a free, open source browser extension that warns shoppers about products on official recall lists. It's maintained by the Safe Aisle project, an independent open source project run by its contributors. In this policy, "we" means the Safe Aisle maintainers and "you" means anyone using the extension or this website.</p>
+      <p>Safe Aisle isn't affiliated with the U.S. Consumer Product Safety Commission (CPSC) or any store.</p>
+
+      <h2 id="extension">2. What the extension does</h2>
+      <p>When you open a product page on a supported store, the extension reads information that's already on the page, such as the product name, brand, model number and barcode (UPC). It compares that information with a recall list saved in your browser. If there's a match, it shows a warning on the page.</p>
+      <p>All of this happens on your computer. The product information, the address of the page and the result of the check are not sent to us or to anyone else. We have no server that receives them.</p>
+      <div class="callout"><p><b>Status:</b> Safe Aisle is in early development. This policy describes the extension as it's designed and built in the public repository. If any of this changes, we'll update this policy before the change ships.</p></div>
+
+      <h2 id="stored">3. What's stored on your device</h2>
+      <p>The extension uses your browser's built in extension storage. Nothing here leaves your device, and removing the extension deletes it.</p>
+      <table>
+        <thead><tr><th scope="col">What</th><th scope="col">Why</th><th scope="col">Where</th></tr></thead>
+        <tbody>
+          <tr><td>Your settings, such as whether Safe Aisle is on, and which stores it runs on</td><td>So your choices are remembered</td><td>Your browser only</td></tr>
+          <tr><td>The latest recall list and the date it was downloaded</td><td>So products can be checked without contacting a server</td><td>Your browser only</td></tr>
+        </tbody>
+      </table>
+      <p>We don't keep a history of the products you've viewed or the warnings you've seen.</p>
+
+      <h2 id="network">4. Network requests</h2>
+      <p>The extension makes one kind of request: once a day it downloads the public recall list, a file built from CPSC data and published as a static file on GitHub Pages. It checks the file's digital signature before using it.</p>
+      <p>The request doesn't include anything about you or your browsing. Like any web request, it reveals your IP address and browser type to the server that hosts the file. That host may keep standard server logs under its own privacy policy. We don't receive or use those logs to identify anyone.</p>
+      <p>Links in a warning, such as "Read the CPSC notice", open the official CPSC website only when you click them.</p>
+
+      <h2 id="permissions">5. Browser permissions</h2>
+      <p>The extension asks for as little access as it can:</p>
+      <ul>
+        <li><code>storage</code>, to save your settings and the recall list on your device.</li>
+        <li><code>alarms</code>, to update the recall list once a day.</li>
+        <li>Access to supported store sites only (at launch: amazon.com, walmart.com, target.com and ebay.com), so it can read product pages there. It can't see any other site.</li>
+      </ul>
+      <p>It doesn't ask for your browsing history, your tabs, or access to all websites.</p>
+
+      <h2 id="reports">6. Wrong match reports</h2>
+      <p>Every warning has a "Wrong match?" button. It opens a pre-filled issue on our public GitHub repository with the product details, so we can fix the match. Nothing is sent automatically: you see the full text, can edit or delete anything, and decide whether to submit it.</p>
+      <p>If you do submit it, the report becomes public on GitHub and is linked to your GitHub account. GitHub's own <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">privacy statement</a> applies to that account.</p>
+
+      <h2 id="ai">7. Optional AI check (not in the current version)</h2>
+      <p>A future version may offer an optional AI check that helps confirm "possible" matches. It will be off by default. If you turn it on, the product details for that check will go either to a model running on your own computer or to an AI provider you choose with your own API key. Nothing will go through us. We'll update this policy, and the extension will ask you, before this is available.</p>
+
+      <h2 id="website">8. This website</h2>
+      <ul>
+        <li>No cookies, analytics, ads, social media widgets or tracking pixels.</li>
+        <li>Fonts and scripts are served from this site, not from third parties.</li>
+        <li>If you switch between day and night mode, the choice is saved in your browser's local storage so it's remembered next time. It never leaves your device.</li>
+        <li>Our web host, GitHub Pages, may keep standard server logs (such as IP address, time and page requested) for security and reliability. We don't use them to identify or profile visitors.</li>
+        <li>Links to GitHub, the Chrome Web Store, Firefox Add-ons and the CPSC take you to sites with their own privacy policies.</li>
+      </ul>
+
+      <h2 id="rights">9. Your rights</h2>
+      <p>Privacy laws such as the GDPR (Europe and the UK) and the CCPA (California) give you rights to see, correct, delete or stop the sale of your personal data. Because we don't collect personal data, we usually have nothing to show, correct or delete. We have never sold personal data and never will.</p>
+      <p>To remove everything Safe Aisle stores, remove the extension from your browser. To remove a GitHub report you submitted, delete or edit it on GitHub, or ask us to.</p>
+
+      <h2 id="children">10. Children</h2>
+      <p>Safe Aisle is made for adult shoppers. Because it collects no personal data, it doesn't knowingly collect data from children.</p>
+
+      <h2 id="changes">11. Changes to this policy</h2>
+      <p>If we change what the extension stores or sends, we'll update this page and the effective date before the change is released, and the change will be visible in the public code history. A change that would collect any personal data would require your clear opt in first.</p>
+
+      <h2 id="contact">12. Contact</h2>
+      <p>Questions about privacy: <a href="mailto:privacy@safeaisle.app">privacy@safeaisle.app</a>, or open an issue on <a href="https://github.com/safeaisle-app/safeaisle-extension/issues" rel="noopener">GitHub</a>.</p>
+    </div>
+  </div>
+</article>
