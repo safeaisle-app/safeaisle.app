@@ -1640,3 +1640,14 @@ body {
 #how {
   overflow: hidden;
 }
+
+/* Background shapes sit behind content, never over buttons */
+.bg-rings,
+.bg-dots {
+  z-index: 0;
+}
+section > .wrap,
+section > .narrow {
+  position: relative;
+  z-index: 1;
+}
