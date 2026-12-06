@@ -1651,3 +1651,76 @@ section > .narrow {
   position: relative;
   z-index: 1;
 }
+
+/* "What we stand for": the owl wakes up (both themes) */
+.owl-eye {
+  transform: scaleY(0.14);
+  transition:
+    transform 700ms var(--ease) 150ms,
+    background-color var(--theme-time) var(--ease);
+}
+.owl-eye i {
+  opacity: 0;
+  transform: scale(0.3);
+  transition:
+    opacity 300ms var(--ease) 700ms,
+    transform 500ms var(--ease) 700ms;
+}
+.band-active .owl-eye {
+  transform: none;
+}
+.band-active .owl-eye i {
+  opacity: 1;
+  transform: none;
+}
+.night-band .bg-rings {
+  opacity: 0.4;
+  transform: scale(0.9);
+  transform-origin: center;
+  transition:
+    opacity 1200ms var(--ease) 300ms,
+    transform 1400ms var(--ease) 300ms,
+    color var(--theme-time) var(--ease);
+}
+.night-band.band-active .bg-rings {
+  opacity: 1;
+  transform: none;
+}
+
+/* Night mode: the section lifts into a lighter panel */
+.night-band::before {
+  content: '';
+  position: absolute;
+  inset: 24px;
+  border-radius: 32px;
+  background: #1f1f1f;
+  border: 1px solid #313131;
+  opacity: 0;
+  transform: scale(0.97);
+  transition:
+    opacity 700ms var(--ease),
+    transform 700ms var(--ease);
+  pointer-events: none;
+  z-index: 0;
+}
+html[data-theme='night'] .night-band.band-active::before {
+  opacity: 1;
+  transform: none;
+}
+html[data-theme='night'] .night-band .ledger {
+  background: #272727;
+}
+@media (max-width: 760px) {
+  .night-band::before {
+    inset: 8px;
+    border-radius: 24px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .owl-eye,
+  .owl-eye i,
+  .night-band .bg-rings {
+    transform: none;
+    opacity: 1;
+  }
+}

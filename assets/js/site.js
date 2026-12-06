@@ -47,7 +47,12 @@ if (bands.length) {
   const visible = new Set();
   const io = new IntersectionObserver(
     (entries) => {
-      entries.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)));
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          visible.add(e.target);
+          e.target.classList.add('band-active');
+        } else visible.delete(e.target);
+      });
       document.body.classList.toggle('in-night', visible.size > 0);
     },
     { rootMargin: '-45% 0px -45% 0px' },
