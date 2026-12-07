@@ -2,8 +2,11 @@
 // The only thing it saves is your theme choice, in this browser's localStorage.
 
 const CONFIG = {
-  // Fill these in once the store listings are live. Until then the buttons
-  // say "coming soon" and point at the source code instead.
+  // STORE LINKS: the one place to set them. Paste each URL once its store
+  // approves the extension, then run `python build.py` and push.
+  //   Chrome:  'https://chromewebstore.google.com/detail/<extension-id>'
+  //   Firefox: 'https://addons.mozilla.org/firefox/addon/safe-aisle/'
+  // While a value is null, its buttons say "Coming soon" and can't be clicked.
   chromeStoreUrl: null,
   firefoxStoreUrl: null,
   repoUrl: 'https://github.com/safeaisle-app/safeaisle-extension',
@@ -129,13 +132,13 @@ document.querySelectorAll('[data-install]').forEach((btn) => {
       btn.href = url;
     } else {
       label.textContent = 'Get Safe Aisle';
-      btn.href = 'index.html#install';
+      btn.href = 'downloads.html';
     }
     return;
   }
   if (browser.mobile || !browser.store) {
     label.textContent = 'Get it for Chrome or Firefox';
-    btn.href = '#install';
+    btn.href = 'downloads.html';
     if (note)
       note.textContent = browser.mobile
         ? 'Safe Aisle runs in desktop Chrome and Firefox. Mobile is on the roadmap.'
@@ -153,6 +156,34 @@ document.querySelectorAll('[data-install]').forEach((btn) => {
     if (note) note.textContent = 'Launching soon. Follow the build on GitHub.';
   }
 });
+
+/* ---------- Downloads page: one card per store ---------- */
+const storeUrls = { chrome: CONFIG.chromeStoreUrl, firefox: CONFIG.firefoxStoreUrl };
+document.querySelectorAll('[data-store-link]').forEach((btn) => {
+  const store = btn.dataset.storeLink;
+  const url = storeUrls[store];
+  const card = btn.closest('[data-store]');
+  if (url) {
+    btn.href = url;
+    btn.removeAttribute('aria-disabled');
+    btn.querySelector('.lbl').textContent = store === 'firefox' ? 'Add to Firefox' : 'Add to Chrome';
+    btn.querySelector('use')?.setAttribute('href', '#i-download-simple');
+  }
+  if (browser.store === store && !browser.mobile && card) {
+    card.classList.add('is-yours');
+    const tag = card.querySelector('.dl-yours');
+    if (tag) tag.hidden = false;
+  }
+});
+const dlStatus = document.querySelector('[data-dl-status]');
+if (dlStatus) {
+  const live = Object.values(storeUrls).filter(Boolean).length;
+  if (live === 2) dlStatus.hidden = true;
+  else if (live === 1)
+    dlStatus.textContent = 'The other store is still reviewing Safe Aisle. Its button switches on once it is approved.';
+  if (browser.mobile)
+    dlStatus.textContent = 'Safe Aisle runs in desktop Chrome and Firefox. Open this page on your computer to install it.';
+}
 
 /* ---------- Scroll reveals: once, on enter ---------- */
 const riseIO = new IntersectionObserver(

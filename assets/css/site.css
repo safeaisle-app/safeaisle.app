@@ -1724,3 +1724,144 @@ html[data-theme='night'] .night-band .ledger {
     opacity: 1;
   }
 }
+
+/* Downloads page */
+.downloads {
+  padding-top: 160px;
+  overflow: hidden;
+}
+.dl-head {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 48px;
+}
+.dl-head .lede {
+  margin-top: 16px;
+}
+.dl-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.dl-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 32px;
+  border-radius: 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition:
+    background-color var(--theme-time) var(--ease),
+    border-color var(--theme-time) var(--ease),
+    opacity 700ms var(--ease),
+    transform 700ms var(--ease);
+}
+.dl-card.is-yours {
+  border-color: var(--text-3);
+}
+.dl-yours {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--bg-2);
+  color: var(--text-2);
+}
+.dl-ico {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--bg-2);
+  margin-bottom: 16px;
+  transition: background-color var(--theme-time) var(--ease);
+}
+.dl-ico .icon {
+  width: 24px;
+  height: 24px;
+}
+.dl-card p {
+  margin: 0 0 24px;
+}
+.dl-btn {
+  margin-top: auto;
+  width: 100%;
+}
+.dl-btn[aria-disabled='true'] {
+  background: var(--bg-2);
+  color: var(--text-3);
+  pointer-events: none;
+}
+.dl-status {
+  max-width: 800px;
+  margin: 24px auto 0;
+  text-align: center;
+  color: var(--text-3);
+}
+.dl-facts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 32px;
+  max-width: 800px;
+  margin: 64px auto 0;
+  padding: 24px 0 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+  color: var(--text-2);
+}
+.dl-facts li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.dl-facts .icon-sm {
+  color: var(--text-3);
+}
+.dl-facts a {
+  text-underline-offset: 4px;
+}
+.more-dl {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--text-2);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.more-dl:hover {
+  color: var(--text);
+}
+.install-note:empty {
+  display: none;
+}
+@media (max-width: 760px) {
+  .downloads {
+    padding-top: 112px;
+  }
+  .dl-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dl-card {
+    padding: 24px;
+  }
+  .dl-yours {
+    top: 24px;
+    right: 24px;
+  }
+  .dl-facts {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

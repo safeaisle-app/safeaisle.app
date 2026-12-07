@@ -13,6 +13,7 @@ NAV_ITEMS = [
     ("index.html#how", "How it works", None),
     ("index.html#why", "Why Safe Aisle", None),
     ("index.html#open-source", "Open source", None),
+    ("downloads.html", "Downloads", "downloads"),
     ("privacy.html", "Privacy", "privacy"),
 ]
 
@@ -95,6 +96,7 @@ FOOTER = f"""<footer class="footer">
       <nav aria-label="Footer">
         <ul class="body-6">
           <li><a href="index.html#how">How it works</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
           <li><a href="index.html#open-source">Open source</a></li>
           <li><a href="https://github.com/safeaisle-app/safeaisle-extension" rel="noopener">GitHub</a></li>
           <li><a href="privacy.html">Privacy policy</a></li>
