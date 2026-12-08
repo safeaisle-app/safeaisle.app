@@ -1895,3 +1895,12 @@ a.icon-btn {
   justify-content: center;
   margin-top: 24px;
 }
+
+/* ---------- Hero: the one red word ---------- */
+.hl-red {
+  color: var(--red-text, #c8231a);
+  -webkit-text-fill-color: #c8231a;
+}
+html[data-theme='night'] .hl-red {
+  -webkit-text-fill-color: #ff453a;
+}
