@@ -71,6 +71,7 @@ def nav(current):
     </a>
     <ul class="nav-links">{links}</ul>
     <div class="nav-actions">
+      <a class="icon-btn gh-btn" href="https://github.com/safeaisle-app/safeaisle-extension" rel="noopener" aria-label="View Safe Aisle on GitHub" title="View Safe Aisle on GitHub">{icon("github-logo", "icon-sm")}</a>
       <button class="icon-btn theme-btn" type="button" aria-label="Switch to night mode" aria-pressed="false">
         {icon("moon", "icon-sm i-moon")}{icon("sun", "icon-sm i-sun")}
       </button>
@@ -86,11 +87,14 @@ FOOTER = f"""<footer class="footer">
   <div class="wrap">
     <div class="footer-grid">
       <div>
+        <div class="footer-brand">
         <a class="brand" href="index.html">
           <img class="logo-day" src="assets/img/safeaisle-symbol.svg" alt="" width="24" height="24">
           <img class="logo-night" src="assets/img/safeaisle-symbol-reversed.svg" alt="" width="24" height="24">
           <span>Safe Aisle</span>
         </a>
+        <a class="icon-btn gh-btn" href="https://github.com/safeaisle-app/safeaisle-extension" rel="noopener" aria-label="View Safe Aisle on GitHub" title="View Safe Aisle on GitHub">{icon("github-logo", "icon-sm")}</a>
+        </div>
         <p class="body-6">A free, open source browser extension that warns you about recalled products while you shop. Not affiliated with the CPSC or any store.</p>
       </div>
       <nav aria-label="Footer">
